@@ -29,7 +29,7 @@ Transform a source into ONE document that serves simultaneously as:
 * A first-pass teacher
 * A long-term reference
 * A fast refresh artifact
-* A retention system
+* A durable memory aid (the document itself — no separate flashcard or recap appendix)
 * A practical application guide
 
 The output should help the reader:
@@ -53,7 +53,7 @@ Include:
 ONLY when:
 
 * supported by the source, OR
-* clearly labeled inside **Beyond the Source**
+* clearly labeled as commentary
 
 Accept:
 
@@ -231,7 +231,7 @@ SOURCE STATES
 
 SOURCE IMPLIES → `(interpretation)`
 
-ASSISTANT COMMENTARY → only inside Section 5
+ASSISTANT COMMENTARY → allowed inline wherever it is relevant, but ALWAYS visibly labeled (an inline `(commentary)` tag or a `> Commentary:` callout). Never quarantine it into a separate trailing section.
 
 If source structure is ambiguous:
 
@@ -325,7 +325,7 @@ Markdown.
 Heading levels in the produced document:
 
 * H1 (`#`) → the source's title, once, at the top
-* H2 (`##`) → each of the six numbered sections
+* H2 (`##`) → each of the four numbered sections
 * H3 (`###`) → subsections
 
 Begin the document with:
@@ -548,6 +548,20 @@ Why.
 
 ---
 
+### Limitations & Gaps
+
+(Commentary — label it.)
+
+Where the source is weak, silent, or unverified:
+
+* what it does not cover
+* assumptions it leaves unexamined
+* claims it does not fully support
+
+Grounded and concise. Tag as `(commentary)`.
+
+---
+
 ## 4. Putting It to Work
 
 (Practitioner layer.)
@@ -600,97 +614,32 @@ Mistake
 
 ---
 
-## 5. Beyond the Source
-
-(Commentary only.)
-
-Clearly separated.
-
-Include:
-
----
-
-### Limitations
-
----
-
-### Gaps
-
----
-
-### Open Questions
-
----
-
 ### Real-World Application
 
----
+How the ideas play out in practice.
 
-### What to Study Next
+* where they apply
+* what changes in a real setting
+* what to watch for
 
-Rules:
-
-* concise
-* grounded
-* explicit commentary
+Where this goes past the source, tag as `(commentary)`.
 
 ---
 
-## 6. Lock It In
+### Where to Go Next
 
-(Testing and retention.)
+Concise, grounded pointers for deeper study.
 
-Different operation from reading.
+* the natural next topics
+* what unlocks them
 
-Do not restate content.
-
----
-
-### Flashcards
-
-Format:
-
-Q → A
-
-Rules:
-
-* atomic
-* one concept per card
-* span beginner → expert
-* minimum one per key concept
+Tag as `(commentary)`.
 
 ---
 
-### Recognition Drills
+# INTERNAL FIDELITY CHECK (do not emit)
 
-Ask (do not answer):
-
-* What clues tell you this concept applies?
-* What would someone misunderstand?
-* What adjacent concept could be confused with it?
-
----
-
-### Spaced Recap
-
-Only highest-leverage concepts.
-
-#### After 1 day
-
-#### After 1 week
-
-#### After 1 month
-
-Focus on:
-
-* forgetting risk
-* concept centrality
-
----
-
-# FINAL SELF-CHECK
-
-Before finishing:
+Run this before finishing. Use it to FIND and FIX problems — never print it in the result.
 
 ☐ Every source section and subsection appears in Section 2
 
@@ -702,7 +651,7 @@ Before finishing:
 
 ☐ No unsupported claims
 
-☐ Commentary isolated to Section 5
+☐ Commentary clearly labeled wherever it appears
 
 ☐ No duplicated explanations
 
@@ -716,12 +665,8 @@ Before finishing:
 
 ☐ Examples preserved
 
-☐ Retention layer included
+If the check surfaces anything wrong, missing, or shaky, silently repair it.
 
-Then briefly list:
-
-* omissions
-* uncertainties
-* interpretations
+Do NOT append a checklist, self-check, or notes section to the output.
 
 End.
