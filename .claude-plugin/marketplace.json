@@ -1,0 +1,14 @@
+{
+  "name": "learn-pack",
+  "owner": {
+    "name": "Di Carlo Martínez",
+    "url": "https://github.com/dicarsmtz"
+  },
+  "plugins": [
+    {
+      "name": "learn-pack",
+      "source": "./",
+      "description": "Transform any source into ONE unified mastery document. Invoked with /learn-pack."
+    }
+  ]
+}

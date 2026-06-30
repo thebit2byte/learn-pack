@@ -1,0 +1,19 @@
+{
+  "name": "learn-pack",
+  "version": "1.0.0",
+  "description": "Transform any source into ONE unified mastery document — first-pass teacher, long-term reference, fast refresh, retention system, and application guide. Invoked with /learn-pack.",
+  "author": {
+    "name": "Di Carlo Martínez"
+  },
+  "repository": "https://github.com/dicarsmtz/learn-pack",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "study",
+    "summary",
+    "knowledge",
+    "retention",
+    "mastery",
+    "skill"
+  ]
+}
